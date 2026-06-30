@@ -1,0 +1,97 @@
+*,::before,::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+}
+
+body,html{
+    height: 100%;
+
+}
+
+body{
+    background: rgb(255, 255, 255);
+    display: grid;
+    place-items: center;
+}
+
+.calculatrice{
+    width: 330px;
+    background: #0ae1fe;
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: -3px -3px 7px #000000, 3px 3px 5px #00000070;
+}
+
+.resultat{
+    height: 60px;
+    width: 100%;
+    background: rgb(255, 250, 113);
+    padding: 50px 30px;
+    border-radius: 10px;
+    box-shadow: inset -3px -3px 7px rgb(23, 22, 103), inset 3px 3px 5px rgb(36, 35, 107);
+}
+
+.resultat input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    padding: 1rem;
+    color:rgb(200, 10, 10);
+    font-size: 20px;
+    text-align: right;
+    border: none;
+    outline: none;
+    font-weight: 500;
+    box-shadow: inset -1px -1px 7px rgb(255, 253, 253), inset 1px 1px 5px rgb(73, 83, 105);
+}
+
+.buttons{
+    padding: 30px 0 0;
+    text-align: center;
+}
+
+input[type='button']{
+    width: 56px;
+    height: 56px;
+    margin: 4px;
+    font-size: 23px;
+    background: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    border: none;
+    outline: none;
+    cursor: pointer;
+    box-shadow: inset -3px -3px 7px rgb(3, 3, 199), inset 3px 3px 5px rgb(21, 21, 126);
+
+}
+
+input[type='button']:active{
+
+    box-shadow: inset -3px -3px 7px rgb(151, 36, 48), inset 3px 3px 5px rgb(196, 63, 11);
+
+}
+
+.reset{
+    width: 100%!important;
+    font-size: 18px;
+}
+
+.infos{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 15px;
+    margin-bottom: 1rem;
+    font-weight: 400;
+}
+
+@media screen and (max-width: 768px) {
+    body{
+        background-color: lightgray;
+    }
+
+    .container{
+        flex-direction: colum;
+    }
+}
